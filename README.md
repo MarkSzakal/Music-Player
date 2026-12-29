@@ -3,7 +3,7 @@
 A Java music player built on my `MusicPlayer` component, with a desktop UI:
 a spinning vinyl record with a tonearm, a clickable waveform seek bar, and a
 queue that takes its color from whatever is playing.
-
+![Music player screenshot](music-player.png)
 ## Features
 
 - Play MP3, WAV, AIFF and AU files
