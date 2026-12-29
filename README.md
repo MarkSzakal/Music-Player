@@ -1,4 +1,4 @@
-# Nocturne — Portfolio Music Player 🎵
+# Nocturne — Portfolio Music Player 
 
 A Java music player built on my `MusicPlayer` component, with a desktop UI:
 a spinning vinyl record with a tonearm, a clickable waveform seek bar, and a
